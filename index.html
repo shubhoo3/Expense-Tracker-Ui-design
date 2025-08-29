@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BudgetBuddy - Personal Expense Tracker</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">BudgetBuddy</div>
+                <div class="logo-subtitle">Personal Finance Tracker</div>
+            </div>
+
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#" class="nav-link active">
+                        <span class="nav-icon icon-dashboard"></span>
+                        Dashboard
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon icon-categories"></span>
+                        Categories
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon icon-reports"></span>
+                        Reports
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#" class="nav-link">
+                        <span class="nav-icon icon-settings"></span>
+                        Settings
+                    </a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="header-left">
+                    <h1>Dashboard</h1>
+                    <p>Welcome back! Here's your financial overview.</p>
+                </div>
+                <div class="user-profile">
+                    <div class="balance-display">
+                        <div class="balance-label">Current Balance</div>
+                        <div class="balance-amount">$4,250.00</div>
+                    </div>
+                    <div class="avatar">JD</div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-content">
+                <!-- Overview Cards -->
+                <section class="overview-cards">
+                    <div class="card card-balance">
+                        <div class="card-header">
+                            <div class="card-title">Total Balance</div>
+                        </div>
+                        <div class="card-value">$4,250.00</div>
+                        <div class="card-change change-positive">
+                            +2.5% from last month
+                        </div>
+                    </div>
+
+                    <div class="card card-spent">
+                        <div class="card-header">
+                            <div class="card-title">Total Spent</div>
+                        </div>
+                        <div class="card-value">$1,890.50</div>
+                        <div class="card-change change-negative">
+                            +5.2% from last month
+                        </div>
+                    </div>
+
+                    <div class="card card-savings">
+                        <div class="card-header">
+                            <div class="card-title">Savings Rate</div>
+                        </div>
+                        <div class="card-value">28%</div>
+                        <div class="card-change change-positive">
+                            +3% from last month
+                        </div>
+                    </div>
+
+                    <div class="card card-category">
+                        <div class="card-header">
+                            <div class="card-title">Top Category</div>
+                        </div>
+                        <div class="card-value">Food & Dining</div>
+                        <div class="card-change">
+                            $680 spent this month
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Main Dashboard Grid -->
+                <div class="dashboard-grid">
+                    <!-- Transaction Table -->
+                    <section class="transactions-section">
+                        <div class="section-header">
+                            <h2 class="section-title">Recent Transactions</h2>
+                        </div>
+
+                        <table class="transactions-table">
+                            <thead>
+                                <tr>
+                                    <th>Date</th>
+                                    <th>Category</th>
+                                    <th>Amount</th>
+                                    <th>Type</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td class="transaction-date">Aug 26, 2025</td>
+                                    <td class="transaction-category">
+                                        <span class="category-dot category-food"></span>
+                                        Grocery Store
+                                    </td>
+                                    <td class="transaction-amount amount-expense">-$85.40</td>
+                                    <td><span class="transaction-type type-expense">Expense</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="transaction-date">Aug 25, 2025</td>
+                                    <td class="transaction-category">
+                                        <span class="category-dot category-salary"></span>
+                                        Salary
+                                    </td>
+                                    <td class="transaction-amount amount-income">+$3,200.00</td>
+                                    <td><span class="transaction-type type-income">Income</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="transaction-date">Aug 24, 2025</td>
+                                    <td class="transaction-category">
+                                        <span class="category-dot category-transport"></span>
+                                        Gas Station
+                                    </td>
+                                    <td class="transaction-amount amount-expense">-$45.20</td>
+                                    <td><span class="transaction-type type-expense">Expense</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="transaction-date">Aug 23, 2025</td>
+                                    <td class="transaction-category">
+                                        <span class="category-dot category-bills"></span>
+                                        Electric Bill
+                                    </td>
+                                    <td class="transaction-amount amount-expense">-$120.75</td>
+                                    <td><span class="transaction-type type-expense">Expense</span></td>
+                                </tr>
+                                <tr>
+                                    <td class="transaction-date">Aug 22, 2025</td>
+                                    <td class="transaction-category">
+                                        <span class="category-dot category-food"></span>
+                                        Restaurant
+                                    </td>
+                                    <td class="transaction-amount amount-expense">-$67.30</td>
+                                    <td><span class="transaction-type type-expense">Expense</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </section>
+
+                    <!-- Spending Breakdown -->
+                    <section class="spending-breakdown">
+                        <div class="section-header">
+                            <h2 class="section-title">Spending Breakdown</h2>
+                        </div>
+
+                        <div class="spending-categories">
+                            <div class="spending-item">
+                                <div class="spending-header">
+                                    <div class="spending-category">
+                                        <span class="category-dot category-food"></span>
+                                        Food & Dining
+                                    </div>
+                                    <div class="spending-amount">$680</div>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill progress-food" style="width: 75%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="spending-item">
+                                <div class="spending-header">
+                                    <div class="spending-category">
+                                        <span class="category-dot category-transport"></span>
+                                        Transport
+                                    </div>
+                                    <div class="spending-amount">$450</div>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill progress-transport" style="width: 50%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="spending-item">
+                                <div class="spending-header">
+                                    <div class="spending-category">
+                                        <span class="category-dot category-bills"></span>
+                                        Bills & Utilities
+                                    </div>
+                                    <div class="spending-amount">$520</div>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill progress-bills" style="width: 58%;"></div>
+                                </div>
+                            </div>
+
+                            <div class="spending-item">
+                                <div class="spending-header">
+                                    <div class="spending-category">
+                                        <span class="category-dot category-entertainment"></span>
+                                        Entertainment
+                                    </div>
+                                    <div class="spending-amount">$240</div>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill progress-entertainment" style="width: 27%;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>
